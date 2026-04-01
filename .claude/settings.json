@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "allow": [
+      "Bash(git check-ignore:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git worktree:*)",
+      "Bash(pip install:*)",
+      "Bash(PYTHONPATH=. pytest tests/test_config.py -v)",
+      "Read",
+      "Write",
+      "Edit",
+      "Bash",
+      "Pip",
+      "Bash(curl -s http://localhost:8000/health)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "context7",
+    "memory",
+    "fetch",
+    "chrome-devtools",
+    "browser-server",
+    "leetcode"
+  ]
+}

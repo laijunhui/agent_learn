@@ -1,0 +1,7 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "python.analysis.extraPaths": ["/Users/dingmaomao/Workplace/ai-project/agent_learn"],
+    "python.defaultInterpreterPath": "/opt/miniconda3/envs/ml/bin/python"
+
+}
